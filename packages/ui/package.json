@@ -1,0 +1,16 @@
+{
+  "name": "@course/ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./styles.css": "./src/styles.css",
+    "./vite": "./src/vite.js",
+    "./*": "./src/*.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "vite": "^6.1.0"
+  }
+}

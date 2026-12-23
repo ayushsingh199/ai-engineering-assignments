@@ -1,0 +1,20 @@
+{
+  "name": "ai-engineering-assignments",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "workspaces": [
+    "packages/*",
+    "week-1",
+    "week-2/*/server",
+    "week-2/*/client",
+    "week-3/01-memory-tutor",
+    "week-3/02-multi-chat-ui",
+    "week-3/03-persistent-memory/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "evidence": "npm run evidence --workspaces --if-present"
+  }
+}

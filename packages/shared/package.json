@@ -1,0 +1,16 @@
+{
+  "name": "@course/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./*": "./src/*.js" },
+  "scripts": { "test": "node --test --test-timeout=60000 test/*.test.js" },
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "mongodb-memory-server-core": "^10.1.4",
+    "mongoose": "^8.9.0"
+  }
+}
