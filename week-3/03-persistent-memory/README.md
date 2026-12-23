@@ -49,4 +49,4 @@ messages       { conversationId: "chat-a", role: "user", content: "My preferred 
 
 ## Tests
 
-`npm test` in `server` includes a reconnect that stands in for a restart. With a key, `npm run evidence` writes `evidence/LIVE_RESULTS.md`.
+`npm test` in `server` includes a reconnect that stands in for a restart. Real Gemini answers are in [`evidence/LIVE_RESULTS.md`](evidence/LIVE_RESULTS.md).

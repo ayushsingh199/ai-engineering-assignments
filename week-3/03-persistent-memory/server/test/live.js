@@ -1,11 +1,12 @@
 /** Runs the acceptance scenarios with the real model and a throwaway database. */
 import mongoose from "mongoose";
-import { createReport } from "@course/shared/evidence";
+import { createReport, paceGemini } from "@course/shared/evidence";
 import { createLlm } from "@course/shared/llm";
 import { connectDB } from "@course/shared/mongo";
 import { serve, startMemoryMongo } from "@course/shared/testing";
 import { createApp } from "../app.js";
 
+paceGemini();
 const llm = createLlm();
 const db = await startMemoryMongo();
 const report = createReport("Week 3, Assignment 03: live results");

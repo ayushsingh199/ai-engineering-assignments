@@ -41,4 +41,4 @@ The prompts ask the model to use tools and stay grounded, but it can still choos
 
 ## Tests
 
-`npm test` covers the acceptance rules without keys. `npm run evidence` sends the assignment's acceptance prompts to the real model and saves `evidence/LIVE_RESULTS.md`, including the tool log.
+`npm test` covers the acceptance rules without keys. `npm run evidence` sends the assignment's acceptance prompts to the real model and saves [`evidence/LIVE_RESULTS.md`](evidence/LIVE_RESULTS.md), including the tool log. The `responses-*.png` images beside it are that report, rendered per assignment.

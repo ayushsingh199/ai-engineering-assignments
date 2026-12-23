@@ -24,4 +24,4 @@ There are three different things here. The **UI state** is what this page shows,
 
 ## Tests
 
-`npm test` covers the reducer. [`evidence`](evidence) has screenshots with offline replies: an isolated second chat, the restored first chat and an error.
+`npm test` covers the reducer. [`evidence`](evidence) has screenshots with real Gemini replies: an isolated second chat and the restored first chat. The error screenshot uses the offline tutor.

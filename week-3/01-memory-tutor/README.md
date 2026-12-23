@@ -30,4 +30,4 @@ IDs are 1 to 100 letters, digits, hyphens or underscores. Errors: 400 invalid in
 
 ## Tests
 
-`npm test`. The memory service tests use only Node's test runner (the bonus task). With a key, `npm run evidence` writes `evidence/LIVE_RESULTS.md`.
+`npm test`. The memory service tests use only Node's test runner (the bonus task). Real Gemini answers are in [`evidence/LIVE_RESULTS.md`](evidence/LIVE_RESULTS.md).

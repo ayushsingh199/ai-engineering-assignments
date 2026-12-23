@@ -37,7 +37,9 @@ Total Available Hours: ${availableHours}
 Current Proficiency: ${goal.proficiency}
 
 Write exactly ${days} entries, labelled "Day 1:" to "Day ${days}:".
-The activities in one day must add up to at most ${goal.hoursPerDay} hours, revision included.
+Give every activity a length in whole minutes, revision included.
+One day has ${goal.hoursPerDay * 60} minutes. The activity minutes must add up to no more than that.
+End each day with "Total: <sum> minutes" and check the sum.
 If the topics do not fit, prioritise them and say what was left out.
 Include learning objectives, time allocation,
 practical exercises and revision sessions.

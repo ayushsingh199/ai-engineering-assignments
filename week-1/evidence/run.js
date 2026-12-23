@@ -1,5 +1,5 @@
 /** Runs every acceptance prompt against the real model and saves evidence/LIVE_RESULTS.md. */
-import { createReport } from "@course/shared/evidence";
+import { createReport, paceGemini } from "@course/shared/evidence";
 import { createLlm } from "@course/shared/llm";
 import { serve } from "@course/shared/testing";
 import { createSupportApp } from "../01-customer-support/app.js";
@@ -11,6 +11,7 @@ import { createExpenseApp } from "../05-expense-assistant/app.js";
 import { createShoppingApp } from "../06-shopping-advisor/app.js";
 import { createSearchTool } from "../shared/search.js";
 
+paceGemini();
 const support = (complaint, tone = "professional") => ({ customerName: "Rahul", complaint, tone });
 const closure = (candidateAnswer) => ({ topic: "JavaScript", difficulty: "beginner", question: "What is a closure in JavaScript?", candidateAnswer });
 const career = (targetRole, currentSkills, location = "India") => ({ targetRole, currentSkills, experienceLevel: "Fresher", location });

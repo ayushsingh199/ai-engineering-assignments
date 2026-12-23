@@ -42,7 +42,13 @@ Apps with a database also need `MONGO_URI` in their own `server/.env`. Copy the 
 
 The automated tests replace only the model (and Tavily). Express, the LangChain agent loop, the custom tools and MongoDB are real. Database tests start a temporary `mongod`, downloading one the first time if none is installed.
 
-Tests cannot show how well Gemini words its answers or which tools it picks. `npm run evidence` records that, and its reports appear only after it has been run with real keys. The `ui-*.png` screenshots were taken against the offline replies, which is why they say "Offline stub, not Gemini".
+Real Gemini and Tavily answers were recorded separately with `npm run evidence`. Each `LIVE_RESULTS.md` holds the requests, responses and, for agents, the tools that ran:
+
+- Week 1: [all six backends](week-1/evidence/LIVE_RESULTS.md)
+- Week 2: [study plan](week-2/01-study-plan/evidence/LIVE_RESULTS.md), [interview preparation](week-2/02-interview-prep/evidence/LIVE_RESULTS.md), [project reviewer](week-2/03-project-reviewer/evidence/LIVE_RESULTS.md)
+- Week 3: [memory tutor](week-3/01-memory-tutor/evidence/LIVE_RESULTS.md), [persistent memory](week-3/03-persistent-memory/evidence/LIVE_RESULTS.md)
+
+The `ui-*.png` screenshots also show real replies, except `ui-error.png`, where the offline tutor simulates a provider failure. The scripts pace themselves for the free Gemini tier (15 requests a minute), so a full run takes about ten minutes. Set `EVIDENCE_RPM` if your quota differs. Model wording varies between runs.
 
 ## Shared code
 

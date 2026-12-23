@@ -5,7 +5,7 @@ import { requireText } from "@course/shared/validate";
 /** Logs every tool LangChain really executes, including Tavily. */
 const toolLogger = {
   handleToolStart(tool, input, runId, parentRunId, tags, metadata, name) {
-    console.log(`[tool:start] ${name ?? tool?.name ?? "tool"} ${input}`);
+    console.log(`[tool:start] ${name ?? tool?.name ?? tool?.id?.at(-1) ?? "tool"} ${input}`);
   },
   handleToolError(error) {
     console.error("[tool:error]", error.message);

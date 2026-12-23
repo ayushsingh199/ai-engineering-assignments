@@ -1,9 +1,10 @@
 /** Runs the acceptance conversation against the real model. */
-import { createReport } from "@course/shared/evidence";
+import { createReport, paceGemini } from "@course/shared/evidence";
 import { createLlm } from "@course/shared/llm";
 import { serve } from "@course/shared/testing";
 import { createApp } from "../app.js";
 
+paceGemini();
 const api = await serve(createApp({ llm: createLlm() }));
 const report = createReport("Week 3, Assignment 01: live results");
 async function ask(name, conversationId, prompt, path = "/api/tutor/chat") {

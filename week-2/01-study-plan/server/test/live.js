@@ -1,9 +1,10 @@
 /** Runs the acceptance scenarios with the real model and a throwaway database. */
-import { createReport } from "@course/shared/evidence";
+import { createReport, paceGemini } from "@course/shared/evidence";
 import { requireEnv } from "@course/shared/env";
 import { reactGoal } from "../scripts/seed.js";
 import { startStudyPilot } from "./harness.js";
 
+paceGemini();
 requireEnv("GEMINI_API_KEY");
 const app = await startStudyPilot({ live: true });
 const report = createReport("Week 2, Assignment 01: live results");

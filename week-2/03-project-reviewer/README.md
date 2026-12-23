@@ -39,4 +39,4 @@ Approving updates the review and then the submission. If the second write fails,
 
 ## Tests
 
-`npm test` in `server`. With a key, `npm run evidence` writes `evidence/LIVE_RESULTS.md`. Screenshots in `evidence` use offline replies.
+`npm test` in `server`. Real Gemini answers are in [`evidence/LIVE_RESULTS.md`](evidence/LIVE_RESULTS.md), and the screenshots beside it show them in the interface.
