@@ -1,0 +1,14 @@
+{
+  "name": "persistent-memory-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "dev:offline": "node test/offline.js",
+    "test": "node --test --test-timeout=60000 test/*.test.js",
+    "evidence": "node test/live.js"
+  },
+  "dependencies": { "@course/shared": "*", "memory-tutor": "*", "express": "^5.1.0", "mongoose": "^8.9.0" }
+}
