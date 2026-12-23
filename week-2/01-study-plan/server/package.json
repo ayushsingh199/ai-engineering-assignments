@@ -1,0 +1,26 @@
+{
+  "name": "studypilot-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "dev:offline": "node test/offline.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test --test-timeout=120000 test/*.test.js",
+    "evidence": "node test/live.js"
+  },
+  "dependencies": {
+    "@course/shared": "*",
+    "@langchain/google": "^0.2.18",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
