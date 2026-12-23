@@ -1,0 +1,13 @@
+{
+  "name": "multi-chat-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./ChatApp": "./src/ChatApp.jsx" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test --test-timeout=60000 test/*.test.js"
+  },
+  "dependencies": { "@course/ui": "*", "react": "^19.0.0", "react-dom": "^19.0.0" }
+}
